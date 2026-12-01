@@ -1,1 +1,13 @@
 
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sudip9933das.twa",
+      "sha256_cert_fingerprints": [
+        "DE:9F:82:3C:31:B8:A8:15:EF:C8:7D:6D:5F:FC:12:C2:DE:E5:EB:A5:F6:69:C4:17:F1:53:96:79:5B:A5:13:ED"
+      ]
+    }
+  }
+]
